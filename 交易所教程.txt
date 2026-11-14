@@ -1,0 +1,6 @@
+亲测环境：Linux系统CentOS7.6、宝塔面板、Nginx、PHP5.6、MySQL5.6，根目录public，伪静态thinkPHP，开启ssl证书
+index.php 修改数据库
+后台域名/admin.html   账号admin  密码123456
+
+前端
+账号bit-z8.com   密码123456

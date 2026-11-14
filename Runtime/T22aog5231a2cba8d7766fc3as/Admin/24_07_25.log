@@ -1,0 +1,1404 @@
+[ 2024-07-25T18:36:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000021s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004768s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000892s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004029s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005233s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0023s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0017s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0011s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001351s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001506s ]
+
+[ 2024-07-25T18:37:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000021s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004881s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000875s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004020s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005202s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0030s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0014s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0014s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0010s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001157s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001471s ]
+
+[ 2024-07-25T18:38:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000026s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005678s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000952s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.005467s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006834s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0019s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0074s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0010s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001299s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001461s ]
+
+[ 2024-07-25T18:39:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000033s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005494s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001136s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004787s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006313s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0017s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0003s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0014s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001189s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001378s ]
+
+[ 2024-07-25T18:40:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000032s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005577s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000924s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004115s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005372s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0023s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001402s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001630s ]
+
+[ 2024-07-25T18:41:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000026s ]
+INFO: [ app_init ] --END-- [ RunTime:0.006863s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001194s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004870s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.007029s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0018s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0014s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0020s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0008s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001654s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001859s ]
+
+[ 2024-07-25T18:42:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000029s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004680s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000872s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003814s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004977s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0003s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0013s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0004s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.000880s ]
+INFO: [ app_end ] --END-- [ RunTime:0.000988s ]
+
+[ 2024-07-25T18:43:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000030s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005132s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000966s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004013s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005273s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0003s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0005s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0003s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0005s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0005s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0020s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0005s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001026s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001194s ]
+
+[ 2024-07-25T18:44:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000022s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005183s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000901s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004370s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005598s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0060s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0004s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0005s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001271s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001425s ]
+
+[ 2024-07-25T18:45:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000022s ]
+INFO: [ app_init ] --END-- [ RunTime:0.006209s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001073s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004220s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005681s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0013s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001416s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001671s ]
+
+[ 2024-07-25T18:46:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000033s ]
+INFO: [ app_init ] --END-- [ RunTime:0.006251s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000943s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004592s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005949s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0017s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0014s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001301s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001510s ]
+
+[ 2024-07-25T18:47:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000076s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005482s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000870s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003624s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004763s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0025s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0020s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001177s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001370s ]
+
+[ 2024-07-25T18:48:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000025s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005047s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000831s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003948s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005123s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0017s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0012s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0009s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001328s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001540s ]
+
+[ 2024-07-25T18:49:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000022s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005220s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000935s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004131s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005416s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0031s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0024s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0014s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0010s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001302s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001465s ]
+
+[ 2024-07-25T18:50:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000020s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004940s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000944s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003747s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004971s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0016s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0012s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001151s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001359s ]
+
+[ 2024-07-25T18:51:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000023s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004781s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000884s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003998s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005247s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0015s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0004s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0005s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001071s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001181s ]
+
+[ 2024-07-25T18:52:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000024s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005624s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000956s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004238s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005511s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0016s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001231s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001499s ]
+
+[ 2024-07-25T18:53:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000038s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005345s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000970s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004210s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005487s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0017s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0018s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001269s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001461s ]
+
+[ 2024-07-25T18:54:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000020s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005952s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001142s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.005266s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006726s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0027s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001203s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001386s ]
+
+[ 2024-07-25T18:55:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000016s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005483s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000953s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004082s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005372s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0024s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0018s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0017s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0012s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0016s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0009s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001200s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001383s ]
+
+[ 2024-07-25T18:56:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000023s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004122s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000920s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003631s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004894s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001191s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001641s ]
+
+[ 2024-07-25T18:57:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000015s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005444s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001061s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004124s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005482s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0019s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0015s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0018s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0034s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0008s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001348s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001554s ]
+
+[ 2024-07-25T18:58:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000021s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004764s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000708s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.002981s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.003926s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0016s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0013s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001304s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001508s ]
+
+[ 2024-07-25T18:59:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000027s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004528s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000775s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004103s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005200s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0021s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0005s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001168s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001353s ]
+
+[ 2024-07-25T19:00:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000027s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005363s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000935s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004329s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005750s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0017s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0012s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0013s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001520s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001725s ]
+
+[ 2024-07-25T19:01:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000022s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005527s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000891s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004231s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005486s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0019s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0006s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0011s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001389s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001637s ]
+
+[ 2024-07-25T19:02:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000025s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004656s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001117s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004366s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005822s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0012s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001218s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001395s ]
+
+[ 2024-07-25T19:03:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000014s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004118s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000733s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003235s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.004211s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0022s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0004s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001161s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001337s ]
+
+[ 2024-07-25T19:04:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000027s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005361s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001199s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004728s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006384s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0016s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0010s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0008s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001150s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001334s ]
+
+[ 2024-07-25T19:05:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000026s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004414s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000900s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003914s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005153s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0019s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0012s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001091s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001261s ]
+
+[ 2024-07-25T19:06:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000029s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004641s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001245s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004452s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006051s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0018s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0011s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0015s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0017s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001580s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001812s ]
+
+[ 2024-07-25T19:07:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000021s ]
+INFO: [ app_init ] --END-- [ RunTime:0.004730s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000920s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004273s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005536s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0018s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0011s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0017s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0078s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001405s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001726s ]
+
+[ 2024-07-25T19:08:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000028s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005666s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000973s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004534s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005870s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0027s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0015s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0015s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001182s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001397s ]
+
+[ 2024-07-25T19:09:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000025s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005751s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001000s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004263s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005630s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0031s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0019s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0013s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0013s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0012s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0008s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001693s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001863s ]
+
+[ 2024-07-25T19:10:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000023s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005118s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000910s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.003934s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005233s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0020s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0011s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001174s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001368s ]
+
+[ 2024-07-25T19:11:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000033s ]
+INFO: [ app_init ] --END-- [ RunTime:0.006240s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001206s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.005003s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006619s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0015s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0008s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0013s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0006s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001598s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001785s ]
+
+[ 2024-07-25T19:12:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000025s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005554s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.000964s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004273s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005628s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0018s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0005s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0006s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0005s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0018s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0007s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0011s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0004s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001383s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001546s ]
+
+[ 2024-07-25T19:13:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000033s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005331s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001102s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004404s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.005849s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0021s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0013s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0004s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0009s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0014s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0007s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001288s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001452s ]
+
+[ 2024-07-25T19:14:37+08:00 ] 157.254.20.5 /Admin/Trade/gethyorder
+INFO: [ app_init ] --START--
+INFO: Run Behavior\BuildLiteBehavior [ RunTime:0.000023s ]
+INFO: [ app_init ] --END-- [ RunTime:0.005583s ]
+INFO: [ app_begin ] --START--
+INFO: Run Behavior\ReadHtmlCacheBehavior [ RunTime:0.001132s ]
+INFO: Run Behavior\CheckLangBehavior [ RunTime:0.004637s ]
+INFO: [ app_begin ] --END-- [ RunTime:0.006208s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 167 行.
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0025s ]
+SQL: SELECT * FROM `tw_menu` WHERE `pid` = 0 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0017s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/gethyorder%' ) LIMIT 1   [ RunTime:0.0007s ]
+SQL: SELECT `id` FROM `tw_menu` WHERE ( url like 'Trade/%' ) LIMIT 1   [ RunTime:0.0004s ]
+SQL: SHOW COLUMNS FROM `tw_menu` [ RunTime:0.0012s ]
+SQL: SELECT `id`,`pid`,`title` FROM `tw_menu` WHERE ( id=5 ) LIMIT 1   [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SELECT DISTINCT  `group` FROM `tw_menu` WHERE ( pid = 5 )  [ RunTime:0.0010s ]
+SQL: SELECT `id`,`url` FROM `tw_menu` WHERE `pid` = 5 AND `hide` = 0 AND `is_dev` = 0  [ RunTime:0.0006s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 238 行.
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '快速合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '币币交易' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0007s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '机器人设置' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0008s ]
+SQL: SELECT `id`,`pid`,`title`,`url`,`tip`,`ico_name` FROM `tw_menu` WHERE `group` = '永续合约' AND `pid` = 5 AND `hide` = 0 AND `is_dev` = 0 ORDER BY sort asc  [ RunTime:0.0010s ]
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+NOTIC: [8] Use of undefined constant IS_ROOT - assumed 'IS_ROOT' /www/wwwroot/z.ayym.cc/Application/Admin/Controller/AdminController.class.php 第 215 行.
+SQL: SHOW COLUMNS FROM `tw_hyorder` [ RunTime:0.0016s ]
+SQL: SELECT COUNT(*) AS tp_count FROM `tw_hyorder` WHERE `status` = 1 AND `tznum` = 0 LIMIT 1   [ RunTime:0.0009s ]
+INFO: [ app_end ] --START--
+INFO: Run Behavior\ShowPageTraceBehavior [ RunTime:0.001132s ]
+INFO: [ app_end ] --END-- [ RunTime:0.001309s ]
+
