@@ -383,6 +383,7 @@ return [
 	"添加" => "Add",
 	"没有保存地址" => "No saved address",
 	"折合" => "Equivalent",
+	"占比" => "Share",
 	"去交易" => "To trade",
 	"财务记录" => "Financial records",
 	"合约建仓" => "Contract warehouse building",
@@ -486,7 +487,7 @@ return [
 	"登录成功" => "Login succeeded",
 	"登录失败" => "Login failed",
 	"用户名已存在" => "User name already exists",
-	"注册成功" => "login was successful",
+	"注册成功" => "Registration successful",
 	"注册失败" => "login has failed",
 	"邮箱未注册" => "Mailbox not registered",
 	"验证码发送成功" => "Verification code sent successfully",
@@ -600,7 +601,7 @@ return [
     "发送" => "send out",
     "在线" => "on-line",
     "不在线" => "Not online",
-    "您好,请问有什么可以帮您?" => "Hello, may I help you?",
+    "您好,请问有什么可以帮您?" => "Hello! How can I help you today?",
     "信息发送失败" => "Message sending failed",
     "在线客服" => "Online Service",
     
@@ -812,4 +813,16 @@ return [
 	
 	
 
+	"验证邮箱" => "Verify Email",
+	"秒" => "sec",
+	"兑换" => "Convert",
+	"资产兑换" => "Convert",
+	"兑换成功" => "Converted successfully",
+	"余额不足" => "Insufficient balance",
+	"暂时无法获取行情价格" => "Price temporarily unavailable",
+	"目前仅支持与 USDT 互兑" => "Only USDT conversions are supported",
+	"兑换失败" => "Conversion failed",
+	"请选择不同币种" => "Please choose different coins",
+	"兑换金额过小" => "Amount too small",
+	"请输入正确的数量" => "Please enter a valid amount",
 ];

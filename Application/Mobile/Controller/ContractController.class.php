@@ -60,7 +60,18 @@ class ContractController extends MobileController
 	                $data['statusstr'] = '<span style="font-size:24px;font-weight:bold;color:red;">-'. $info['ploss'] .'</span>';
 	            }
 	            
-	            $data['code'] = 2;
+	                        $data['coinname'] = $info['coinname'];
+            $data['hyzd'] = $info['hyzd'];
+            $data['num'] = $info['num'];
+            $data['duration'] = $info['time'];
+            $data['buyprice'] = $info['buyprice'];
+            $data['sellprice'] = $info['sellprice'];
+            $data['ploss'] = $info['ploss'];
+            $data['is_win'] = $info['is_win'];
+            $data['buytime'] = $info['buytime'];
+            $data['selltime'] = $info['selltime'];
+            $data['hybl'] = $info['hybl'];
+$data['code'] = 2;
 	            $this->ajaxReturn($data);
 	        }
 	    }else{
@@ -117,7 +128,18 @@ class ContractController extends MobileController
 	                $data['statusstr'] = '<span style="font-size:24px;font-weight:bold;color:red;">-'. $info['ploss'] .'</span>';
 	            }
 	            
-	            $data['code'] = 2;
+	                        $data['coinname'] = $info['coinname'];
+            $data['hyzd'] = $info['hyzd'];
+            $data['num'] = $info['num'];
+            $data['duration'] = $info['time'];
+            $data['buyprice'] = $info['buyprice'];
+            $data['sellprice'] = $info['sellprice'];
+            $data['ploss'] = $info['ploss'];
+            $data['is_win'] = $info['is_win'];
+            $data['buytime'] = $info['buytime'];
+            $data['selltime'] = $info['selltime'];
+            $data['hybl'] = $info['hybl'];
+$data['code'] = 2;
 	            $this->ajaxReturn($data);
 	        }
 	    }else{
@@ -336,8 +358,8 @@ class ContractController extends MobileController
 	        $odata['status'] = 1;
 	        $odata['is_win'] = 0;
 	        $odata['buytime'] = date("Y-m-d H:i:s",time());
-	        $odata['selltime'] = date("Y-m-d H:i:s",(time()+$ctime*60));
-	        $odata['intselltime'] = time() + $ctime*60;
+	        $odata['selltime'] = date("Y-m-d H:i:s",(time()+$ctime));
+	        $odata['intselltime'] = time()+$ctime;
 	        $odata['buyprice'] = $close;
 	        $odata['sellprice'] = '';
 	        $odata['ploss'] = 0;
@@ -484,8 +506,8 @@ class ContractController extends MobileController
 	        $odata['status'] = 1;
 	        $odata['is_win'] = 0;
 	        $odata['buytime'] = date("Y-m-d H:i:s",time());
-	        $odata['selltime'] = date("Y-m-d H:i:s",(time()+$ctime*60));
-	        $odata['intselltime'] = time() + $ctime*60;
+	        $odata['selltime'] = date("Y-m-d H:i:s",(time()+$ctime));
+	        $odata['intselltime'] = time()+$ctime;
 	        $odata['buyprice'] = $close;
 	        $odata['sellprice'] = '';
 	        $odata['ploss'] = 0;
@@ -572,7 +594,7 @@ class ContractController extends MobileController
         $this->assign('smybol',$smybol);
         
         //获取合约设置项
-        $hyset = M("hysetting")->where(array('id'=>1))->field("hy_time,hy_ykbl,hy_tzed")->find();
+        $hyset = M("hysetting")->where(array('id'=>1))->field("hy_time,hy_ykbl,hy_tzed,hy_min")->find();
         $hy_time = $hyset['hy_time'];
         $hy_ykbl = $hyset['hy_ykbl'];
         $hy_tzed = $hyset['hy_tzed'];
@@ -592,6 +614,7 @@ class ContractController extends MobileController
         
         $this->assign("cd",$cd);
         $this->assign('ed',$ed);
+        $this->assign('hymin',$hyset['hy_min']);
         //获取会员资产
         $minfo = M("user_coin")->where(array('userid'=>$uid))->find();
         $usdt_blan = $minfo['usdt'];

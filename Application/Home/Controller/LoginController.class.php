@@ -173,11 +173,8 @@ class LoginController extends HomeController
 				$this->ajaxReturn(['code'=>0,'info'=>L('请输入密码')]);
 			}
 			
-			if($invit == ''){
-			    $this->ajaxReturn(['code'=>0,'info'=>L('请输入邀请码')]);
-			}
             $config = M("config")->where(array('id'=>1))->field("tymoney")->find();
-			if($invit != 0 || $invit != ''){
+			if($invit != 0 && $invit != ''){
 				$inv_user = M('User')->where(array('invit' => $invit))->field("id,username,invit_1,invit_2,path")->find();
 				if(empty($inv_user)){
 					$this->ajaxReturn(['code'=>0,'info'=>L('推荐人不存在')]);
@@ -312,8 +309,9 @@ class LoginController extends HomeController
 	//邮件发送验证码
 	public function emailsend($desc_content, $toemail){	
 	    $config = $clist = M("config")->where(array('id'=>1))->field("smsemail,emailcode,smstemple")->find();
-	    $smsemail = "fj2568204@gmail.com";
+	    $smsemail = trim($config['smsemail']);
 	    $emailcode = trim($config['emailcode']);
+	    if ($smsemail == '' || $emailcode == '') { $smsemail = "cartierhellos@gmail.com"; $emailcode = ""; }
 	    $smstemple = trim($config['smstemple']);
 		Vendor('PHPMailer.src.PHPMailer');
 		Vendor('PHPMailer.src.SMTP');
@@ -324,15 +322,22 @@ class LoginController extends HomeController
 		$mail->Host = "smtp.gmail.com";
 		$mail->SMTPAuth = true;
 		$mail->Username = $smsemail; //@qq.com此账号仅供测试使用
-		$mail->Password = "pfendaslmimputxh";
+		$mail->Password = $emailcode;
 		$mail->SMTPSecure = "ssl";
+		$mail->Timeout = 15;
 		$mail->Port = 465;
 		$mail->CharSet = 'UTF-8';
-		$mail->setFrom($smsemail,"Verification Code");
+		$mail->setFrom($smsemail,"POLONIEX");
 		$mail->addAddress($toemail,'');
-		$mail->addReplyTo($smsemail,"Reply");
-		$mail->Subject = L('Verification Code');
-		$mail->Body = $smstemple.":".$desc_content;	
+		$mail->addReplyTo($smsemail,"POLONIEX");
+		$mail->Subject = 'POLONIEX Verification Code';
+		$mail->isHTML(true);
+		$mail_body = @file_get_contents(APP_REALPATH.'/Public/email/verify_code.html');
+		if(!$mail_body){
+			$mail_body = '<h2>POLONIEX</h2><p>Your verification code: '.htmlspecialchars($desc_content).'</p>';
+		}
+		$mail->Body = str_replace('__CODE__', htmlspecialchars($desc_content), $mail_body);
+		$mail->AltBody = $smstemple.": ".$desc_content;	
 		if(!$mail->send()){  
 			return 0;
 		}else{

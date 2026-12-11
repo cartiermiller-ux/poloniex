@@ -1,6 +1,7 @@
 <?php
 require dirname(__FILE__).'/secure.php';
 return array(
+	'DEFAULT_TIMEZONE' => 'Europe/Berlin',
 	'DB_TYPE'              => DB_TYPE,
 	'DB_HOST'              => DB_HOST,
 	'DB_NAME'              => DB_NAME,
@@ -18,7 +19,7 @@ return array(
 	'URL_HTML_SUFFIX'      => '',  //伪静态
 	'LANG_SWITCH_ON'       => true, //开启多语言支持开关
 	
-	'LANG_AUTO_DETECT'     => true, // 自动侦测语言
+	'LANG_AUTO_DETECT'     => true, // 默认英文
 	'DEFAULT_LANG'         => 'en-us', // 默认语言
 	'LANG_LIST'     	   => 'zh-cn,en-us,fr-fr,de-de,it-it,ja-jp,ko-kr,tr-tr,pty-pty,pty1-pty1,yd-yd,eyu-eyu,waht',
 	'VAR_LANGUAGE'         => 'Lang', //默认语言切换变量

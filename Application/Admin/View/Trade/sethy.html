@@ -30,14 +30,14 @@
 									<td class="item-label" style="width:100px;">合约结单时间 :</td>
 									<td style="width:300px;">
 									    <p><input type="text" class="form-control input-10x" name="hy_time" value="{$info['hy_time']}"></p>
-									    <p style="color:red;">注意： 如时间为：1分钟、3分钟、5分钟、30分钟，则请用字母逗号将时间分开，如输入：1,3,5,8。如没有此玩法则留空。必须为四个</p>
+									    <p style="color:red;">注意：单位为秒，按顺序填写，如 30秒、60秒、90秒、120秒、190秒，则输入：30,60,90,120,190。必须与盈亏比例数量一致</p>
 									</td>
 								</tr>
 								<tr class="controls">
 									<td class="item-label" style="width:100px;">合约盈亏比例 :</td>
 									<td style="width:300px;">
 									    <p><input type="text" class="form-control input-10x" name="hy_ykbl" value="{$info['hy_ykbl']}"></p>
-									    <p style="color:red;">注意： 如比例为：75%、77%，80%、85%，则请用字母逗号将比例分开，如输入：75,77,80,85。必须为四个，且不得为空</p>
+									    <p style="color:red;">注意：按顺序对应结算时间填写，如 15%、30%、45%、60%、90%，则输入：15,30,45,60,90。不得为空</p>
 									</td>
 								</tr>
 								
@@ -85,7 +85,7 @@
 									<td class="item-label" style="width:100px;">投资最低额度 :</td>
 									<td style="width:300px;">
 									    <p><input type="text" class="form-control input-10x" name="hy_min" value="{$info['hy_min']}"></p>
-									    <p style="color:red;">每单最低投资额度</p>
+									    <p style="color:red;">每单最低投资额度；填 0 表示不限制</p>
 									</td>
 								</tr>
 

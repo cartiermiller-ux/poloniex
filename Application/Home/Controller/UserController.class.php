@@ -541,7 +541,7 @@ class UserController extends HomeController
 	//上传图片
 	public function recharge_img(){
         $upload = new \Think\Upload();
-        $upload->maxSize = 3145728;
+        $upload->maxSize = 20971520;
         $upload->exts = array('jpg', 'gif', 'png', 'jpeg');
         $upload->rootPath = './Public/Static/payimgs/';
         $upload->autoSub = false;

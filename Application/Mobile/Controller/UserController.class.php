@@ -6,7 +6,7 @@ class UserController extends MobileController
 	protected function _initialize()
 	{
 		parent::_initialize();
-		$allow_action=array("index","getmoneyinfo","getallzhehe","login","qianbao","qianbaoadd","qianbao_coin_list","upqianbao","delqianbao","log","czcoin","getsymbol","czpage","recharge_img","paycoin","czlist","czinfo","txcoin","getcoinnum","txpage","txaddlist","plusaddress","upplusaddress","getaddress","tbhandle","txlist","txinfo","coininfo","getnewprice","deladdress","addresslist","getmoneyusdt","getmoneybtc","getmoneyeth","getmoneyeos","getmoneydoge","getmoneybch","getmoneyltc","getmoneytrx","getmoneyxrp","getmoneyiotx","getmoneyfil","getmoneyshib","getmoneyflow","getmoneyjst","getmoneyitc","getmoneyht","getmoneyogo","getmoneyusdz","getmoneyatm","getmoneyttc","authrz","upauthrz","online","uptxt","getlineinfo","cztax","paytax","transfer","update_levermoney","getmoneysol");
+		$allow_action=array("index","getmoneyinfo","getallzhehe","login","qianbao","qianbaoadd","qianbao_coin_list","upqianbao","delqianbao","log","czcoin","getsymbol","czpage","recharge_img","paycoin","czlist","czinfo","txcoin","getcoinnum","txpage","txaddlist","plusaddress","upplusaddress","getaddress","tbhandle","txlist","txinfo","coininfo","getnewprice","deladdress","addresslist","getmoneyusdt","getmoneybtc","getmoneyeth","getmoneyeos","getmoneydoge","getmoneybch","getmoneyltc","getmoneytrx","getmoneyxrp","getmoneyiotx","getmoneyfil","getmoneyshib","getmoneyflow","getmoneyjst","getmoneyitc","getmoneyht","getmoneyogo","getmoneyusdz","getmoneyatm","getmoneyttc","authrz","upauthrz","online","uptxt","getlineinfo","cztax","paytax","transfer","convert","upconvert","upconvertall","update_levermoney","getmoneysol");
 		if(!in_array(ACTION_NAME,$allow_action)){
 			$this->error("非法操作");
 		}
@@ -201,7 +201,6 @@ class UserController extends MobileController
         $size = 3;
         $errorLevel = 16;
         $object->png($url, $drpath . '/' . $imgma, $errorLevel, $size);
-        $object->scerweima1($url,$urel,$url);
 	    $this->assign("address",$address);
 	    
 	    
@@ -1080,6 +1079,7 @@ class UserController extends MobileController
 	    $id = trim(I('get.id'));
         $cinfo = M("coin")->where(array('id'=>$id))->find();
         $coinname = $cinfo['name'];
+        if(!in_array($coinname,array('usdt','btc','eth','usdc'))){ $this->redirect('User/txcoin'); }
         $uid = userid();
         $qblist = M("user_qianbao")->where(array('userid'=>$uid,'name'=>$coinname))->order("id desc")->select();
         $this->assign('qblist',$qblist);
@@ -1094,9 +1094,9 @@ class UserController extends MobileController
 	       $this->redirect('User/txcoin');
 	   }
 	   $info = M("coin")->where(array('id'=>$id))->find();
-	   $this->assign('info',$info);
-	   
 	   $coinname = $info['name'];
+	   if(!in_array($coinname,array('usdt','btc','eth','usdc'))){ $this->redirect('User/txcoin'); }
+	   $this->assign('info',$info);
 	   $uid = userid();
 	   $minfo = M("user_coin")->where(array('userid'=>$uid))->find();
 	   $money = $minfo[$coinname];
@@ -1116,7 +1116,7 @@ class UserController extends MobileController
 	    if($uid <= 0){
 	        $this->redirect('Login/index');
 	    }
-	    $clist = M("coin")->where(array('txstatus'=>1))->field("id,name,title")->select();
+	    $clist = M("coin")->where(array('txstatus'=>1,'name'=>array('in',array('usdt','btc','eth','usdc'))))->field("id,name,title")->order('sort asc')->select();
 	    $minfo = M("user_coin")->where(array('userid'=>$uid))->find();
 	    
 	    if(!empty($clist)){
@@ -1389,10 +1389,191 @@ class UserController extends MobileController
 		$this->display();
 	}
 	
+
+	// 资产兑换页面
+	public function convert(){
+	    $uid = userid();
+	    if($uid <= 0){
+	        $this->redirect('Login/index');
+	    }
+	    $allowed = array('usdt','btc','eth','doge','bch','ltc','iota','fil','flow','jst');
+	    $minfo = M("user_coin")->where(array('userid'=>$uid))->find();
+	    $balances = array();
+	    foreach($allowed as $c){
+	        $balances[$c] = isset($minfo[$c]) ? floatval($minfo[$c]) : 0;
+	    }
+	    $prices = $this->convert_prices();
+	    $this->assign('allowed',$allowed);
+	    $this->assign('balances',$balances);
+	    $this->assign('prices',$prices);
+	    $this->display();
+	}
+
+	// 获取 Vexus 行情适配器价格（只读），5秒文件缓存
+	private function convert_prices(){
+	    $cache = APP_REALPATH . '/Runtime/convert_prices.json';
+	    if(file_exists($cache) && (time() - filemtime($cache)) < 5){
+	        $data = json_decode(file_get_contents($cache), true);
+	        if(is_array($data) && count($data) > 0){
+	            return $data;
+	        }
+	    }
+	    $prices = array();
+	    $raw = @file_get_contents('http://127.0.0.1:5007/market/tickers');
+	    if($raw){
+	        $obj = json_decode($raw, true);
+	        if(isset($obj['data']) && is_array($obj['data'])){
+	            foreach($obj['data'] as $row){
+	                $sym = strtolower($row['symbol']);
+	                if(substr($sym,-4) != 'usdt'){ continue; }
+	                $base = substr($sym, 0, -4);
+	                $price = floatval($row['close']);
+	                if($base != '' && $price > 0){ $prices[$base] = $price; }
+	            }
+	        }
+	    }
+	    if(count($prices) > 0){
+	        @file_put_contents($cache, json_encode($prices));
+	    }
+	    return $prices;
+	}
+
+	private function convert_price($coin){
+	    $prices = $this->convert_prices();
+	    if(isset($prices[$coin]) && $prices[$coin] > 0){
+	        return floatval($prices[$coin]);
+	    }
+	    $ch = curl_init();
+	    curl_setopt($ch, CURLOPT_URL, 'https://api.huobi.pro/market/detail/merged?symbol='.$coin.'usdt');
+	    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+	    curl_setopt($ch, CURLOPT_TIMEOUT, 5);
+	    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+	    curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
+	    $res = curl_exec($ch);
+	    curl_close($ch);
+	    $j = json_decode($res, true);
+	    if(isset($j['tick']['close']) && $j['tick']['close'] > 0){
+	        return floatval($j['tick']['close']);
+	    }
+	    return 0;
+	}
+
+	// 资产兑换提交
+	public function upconvert(){
+	    if(!IS_POST){
+	        $this->ajaxReturn(array('code'=>0,'info'=>'Invalid request'));
+	    }
+	    $uid = userid();
+	    if($uid <= 0){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('请先登陆')));
+	    }
+	    $allowed = array('usdt','btc','eth','doge','bch','ltc','iota','fil','flow','jst');
+	    $from = strtolower(trim(I('post.from')));
+	    $to = strtolower(trim(I('post.to')));
+	    $num = floatval(I('post.num'));
+	    if(!in_array($from,$allowed) || !in_array($to,$allowed)){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('参数错误')));
+	    }
+	    if($from == $to){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('请选择不同币种')));
+	    }
+	    if($from != 'usdt' && $to != 'usdt'){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('目前仅支持与 USDT 互兑')));
+	    }
+	    if($num <= 0){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('请输入正确的数量')));
+	    }
+	    $minfo = M("user_coin")->where(array('userid'=>$uid))->find();
+	    $balance = isset($minfo[$from]) ? floatval($minfo[$from]) : 0;
+	    if($balance < $num){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('余额不足')));
+	    }
+	    $price = ($from == 'usdt') ? 1 : $this->convert_price($from);
+	    if($price <= 0){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('暂时无法获取行情价格')));
+	    }
+	    if($from == 'usdt'){
+	        $out = $num / $price;
+	    }else{
+	        $out = $num * $price;
+	    }
+	    $out = round($out, 8);
+	    if($out <= 0){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('兑换金额过小')));
+	    }
+	    $model = M("user_coin");
+	    $dec = $model->where(array('userid'=>$uid))->setDec($from, $num);
+	    if(!$dec){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('兑换失败')));
+	    }
+	    $inc = $model->where(array('userid'=>$uid))->setInc($to, $out);
+	    if(!$inc){
+	        $model->where(array('userid'=>$uid))->setInc($from, $num);
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('兑换失败')));
+	    }
+	    $uinfo = M("user")->where(array('id'=>$uid))->find();
+	    $after_from = $balance - $num;
+	    $after_to = floatval(isset($minfo[$to]) ? $minfo[$to] : 0) + $out;
+	    M("bill")->add(array(
+	        'uid'=>$uid,'username'=>$uinfo['username'],'num'=>$num,'coinname'=>strtoupper($from),
+	        'afternum'=>$after_from,'type'=>6,'addtime'=>date('Y-m-d H:i:s'),'st'=>1,
+	        'remark'=>L('资产兑换').' '.strtoupper($from).' -> '.strtoupper($to)
+	    ));
+	    M("bill")->add(array(
+	        'uid'=>$uid,'username'=>$uinfo['username'],'num'=>$out,'coinname'=>strtoupper($to),
+	        'afternum'=>$after_to,'type'=>6,'addtime'=>date('Y-m-d H:i:s'),'st'=>1,
+	        'remark'=>L('资产兑换').' '.strtoupper($from).' -> '.strtoupper($to)
+	    ));
+	    $this->ajaxReturn(array('code'=>1,'info'=>L('兑换成功'),'amount'=>$out));
+	}
+
+	// 一键把所有非 USDT 资产兑换成 USDT
+	public function upconvertall(){
+	    if(!IS_POST){ $this->ajaxReturn(array('code'=>0,'info'=>'Invalid request')); }
+	    $uid = userid();
+	    if($uid <= 0){ $this->ajaxReturn(array('code'=>0,'info'=>L('请先登陆'))); }
+	    $minfo = M("user_coin")->where(array('userid'=>$uid))->find();
+	    if(empty($minfo)){ $this->ajaxReturn(array('code'=>0,'info'=>L('账户不存在'))); }
+	    $uinfo = M("user")->where(array('id'=>$uid))->find();
+	    $coins = M("coin")->where(array('name'=>array('neq','usdt')))->field("name")->select();
+	    $converted = array();
+	    $skipped = array();
+	    $total = 0;
+	    $model = M("user_coin");
+	    foreach($coins as $row){
+	        $coin = strtolower($row['name']);
+	        if($coin == '' || $coin == 'usdt'){ continue; }
+	        if(!isset($minfo[$coin])){ continue; }
+	        $balance = floatval($minfo[$coin]);
+	        if($balance <= 0.00000001){ continue; }
+	        $price = $this->convert_price($coin);
+	        if($price <= 0){ $skipped[] = strtoupper($coin); continue; }
+	        $out = round($balance * $price, 8);
+	        if($out <= 0){ $skipped[] = strtoupper($coin); continue; }
+	        $dec = $model->where(array('userid'=>$uid))->setDec($coin, $balance);
+	        if(!$dec){ $skipped[] = strtoupper($coin); continue; }
+	        $inc = $model->where(array('userid'=>$uid))->setInc('usdt', $out);
+	        if(!$inc){
+	            $model->where(array('userid'=>$uid))->setInc($coin, $balance);
+	            $skipped[] = strtoupper($coin); continue;
+	        }
+	        $aftercoin = 0;
+	        $afterusdt = floatval($minfo['usdt']) + $out;
+	        M("bill")->add(array('uid'=>$uid,'username'=>$uinfo['username'],'num'=>$balance,'coinname'=>strtoupper($coin),'afternum'=>0,'type'=>6,'addtime'=>date('Y-m-d H:i:s'),'st'=>1,'remark'=>L('一键兑换USDT')));
+	        M("bill")->add(array('uid'=>$uid,'username'=>$uinfo['username'],'num'=>$out,'coinname'=>'USDT','afternum'=>$afterusdt,'type'=>6,'addtime'=>date('Y-m-d H:i:s'),'st'=>1,'remark'=>L('一键兑换USDT')));
+	        $converted[] = array('coin'=>strtoupper($coin),'amount'=>$balance,'usdt'=>$out,'price'=>$price);
+	        $total += $out;
+	    }
+	    if($total <= 0){
+	        $this->ajaxReturn(array('code'=>0,'info'=>L('没有可兑换的资产'),'skipped'=>$skipped));
+	    }
+	    $this->ajaxReturn(array('code'=>1,'info'=>L('兑换成功'),'total'=>round($total,8),'converted'=>$converted,'skipped'=>$skipped));
+	}
+
 	//上传图片
 	public function recharge_img(){
         $upload = new \Think\Upload();
-        $upload->maxSize = 3145728;
+        $upload->maxSize = 20971520;
         $upload->exts = array('jpg', 'gif', 'png', 'jpeg');
         $upload->rootPath = './Public/Static/payimgs/';
         $upload->autoSub = false;

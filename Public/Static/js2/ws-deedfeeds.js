@@ -1,6 +1,6 @@
 
 
-const wssUrl = "wss://api.huobi.pro/ws"
+const wssUrl = (location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws"
 // const wssUrl = 'wss://api-aws.huobi.pro/ws';  // 实时币种价格
 const pako = window.pako
 // 'm1','h1', 'd1', 'w1', 'M1'

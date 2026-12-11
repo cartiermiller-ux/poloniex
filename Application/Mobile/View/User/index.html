@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.0/dist/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">	
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/Public/Static/vendor/bootstrap/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">	
+	<link rel="stylesheet" href="/Public/Static/vendor/bootstrap-icons/bootstrap-icons.css">
 	<link rel="stylesheet" type="text/css" href="/Public/Static/css/base2.css" />
 	<link rel="stylesheet" type="text/css" href="/Public/Static/css/nologed.css" />
 	<link rel="stylesheet" href="/Public/Static/Icoinfont/iconfont.css">
@@ -150,7 +150,6 @@
                     </a>
                 </div>
             </div>
-            
         </div>
         
         <div class="findbox">
@@ -189,7 +188,7 @@
                     </div>
                 <div style="float: right;width: 15rem;    margin-top: -14px;">
                     <span style="font-size: 10px;">{:L('通过提供更多个人资料信息来获取更高限额和二级功能。')}</span>
-                    <a href="{:U('User/czcoin')}">
+                    <a href="{:U('User/authrz')}">
                         <div class="allmbox_cbtn1">
                             <span class="fch" style="color:#007a08">{:L('验证身份')}</span>
                         </div>
@@ -197,7 +196,89 @@
                 </div>
             </div>
             </div>
-            
+
+            <a href="javascript:;" id="onekeyusdt" style="display:block;width:100%;height:44px;line-height:44px;text-align:center;background:linear-gradient(90deg,#03A66D,#06c98a);color:#fff;border-radius:12px;margin-top:14px;font-size:16px;font-weight:600;box-shadow:0 6px 18px rgba(3,166,109,.27);text-decoration:none;">One-Click Convert to USDT</a>
+            <div style="text-align:center;font-size:11px;color:#9aa4b2;margin-top:6px;">Automatically convert all non-USDT assets to USDT at live market prices.</div>
+
+            <div id="onekeyModal" style="display:none;position:fixed;left:0;top:0;width:100%;height:100%;z-index:999999;background:rgba(15,23,42,.48);align-items:center;justify-content:center;backdrop-filter:blur(2px);">
+                <div style="width:86%;max-width:350px;background:#fff;border-radius:18px;padding:24px 20px 16px;box-shadow:0 22px 60px rgba(0,0,0,.22);animation:cvPop .22s ease-out;">
+                    <div id="onekeyModalTitle" style="font-size:18px;font-weight:700;color:#111;text-align:center;">Convert to USDT</div>
+                    <div id="onekeyModalText" style="font-size:14px;line-height:23px;color:#5c6675;text-align:center;margin-top:12px;word-break:break-word;">Convert all non-USDT assets to USDT at live market prices?</div>
+                    <div id="onekeyModalActions" style="display:flex;gap:10px;margin-top:22px;"></div>
+                </div>
+            </div>
+            <style>
+                @keyframes cvPop{from{opacity:0;transform:scale(.94) translateY(8px);}to{opacity:1;transform:scale(1) translateY(0);}}
+                #onekeyModal button{flex:1;height:44px;border:none;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer;outline:none;}
+                #onekeyModal button.cv-cancel{background:#f2f4f7;color:#5c6675;}
+                #onekeyModal button.cv-ok{background:#03A66D;color:#fff;box-shadow:0 4px 12px rgba(3,166,109,.25);}
+                #onekeyModal button:active{opacity:.85;}
+            </style>
+
+            <script type="text/javascript">
+            (function(){
+                var btn = document.getElementById('onekeyusdt');
+                var modal = document.getElementById('onekeyModal');
+                var titleEl = document.getElementById('onekeyModalTitle');
+                var textEl = document.getElementById('onekeyModalText');
+                var actionsEl = document.getElementById('onekeyModalActions');
+
+                function closeModal(){ modal.style.display = 'none'; }
+
+                function openModal(title, text, actions){
+                    titleEl.innerHTML = title;
+                    textEl.innerHTML = text;
+                    actionsEl.innerHTML = '';
+                    for (var i = 0; i < actions.length; i++) {
+                        (function(a){
+                            var b = document.createElement('button');
+                            b.className = a.primary ? 'cv-ok' : 'cv-cancel';
+                            b.innerHTML = a.label;
+                            b.onclick = function(){
+                                if (a.close !== false) closeModal();
+                                if (a.onClick) a.onClick();
+                            };
+                            actionsEl.appendChild(b);
+                        })(actions[i]);
+                    }
+                    modal.style.display = 'flex';
+                }
+
+                function doConvert(){
+                    btn.style.opacity = '0.6';
+                    btn.innerHTML = 'Converting...';
+                    var xhr = new XMLHttpRequest();
+                    xhr.open('POST', '/User/upconvertall', true);
+                    xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+                    xhr.onreadystatechange = function(){
+                        if (xhr.readyState !== 4) return;
+                        btn.style.opacity = '1';
+                        btn.innerHTML = 'One-Click Convert to USDT';
+                        var res = null;
+                        try { res = JSON.parse(xhr.responseText); } catch(e) {}
+                        if (res && res.code == 1) {
+                            var total = parseFloat(res.total || 0).toFixed(2);
+                            openModal('Conversion Successful', 'Credited <span style="color:#03A66D;font-weight:700;">' + total + '</span> USDT<br>USDT has been credited to your spot account.', [
+                                {label:'OK', primary:true, onClick:function(){ location.reload(); }}
+                            ]);
+                        } else {
+                            openModal('Notice', (res && res.info) ? res.info : 'No convertible assets', [
+                                {label:'OK', primary:true}
+                            ]);
+                        }
+                    };
+                    xhr.send('');
+                }
+
+                btn.onclick = function(){
+                    openModal('Convert to USDT', 'Convert all non-USDT assets to USDT at live market prices?', [
+                        {label:'Cancel'},
+                        {label:'Confirm', primary:true, onClick:doConvert}
+                    ]);
+                };
+            })();
+            </script>
+
             <div class="item">
                 <div style="text-align: center;">
                     <span>{:L('总额')}</span>
@@ -222,7 +303,7 @@
                                 </div>
                             </div>
                             <div style="width:100%;height:60px;">
-                                <div style="width:33.33%;height:60px;float:left;">
+                                <div style="width:25%;height:60px;float:left;">
                                     <div style="width:100%;height:30px;line-height:40px;">
                                         <span style="color:#cbcbcb;">{:L("可用")}</span>
                                     </div>
@@ -230,7 +311,7 @@
                                         <span class="fch" id="num_{$vo.name}">0.000000</span>
                                     </div>
                                 </div>
-                                <div style="width:33.33%;height:60px;float:left;">
+                                <div style="width:25%;height:60px;float:left;">
                                     <div style="width:100%;height:30px;line-height:40px;">
                                         <span style="color:#cbcbcb;">{:L("冻结")}</span>
                                     </div>
@@ -238,12 +319,20 @@
                                         <span class="fch" id="numd_{$vo.name}">0.000000</span>
                                     </div>
                                 </div>
-                                <div style="width:33.33%;height:60px;float:left;">
+                                <div style="width:25%;height:60px;float:left;">
                                     <div style="width:100%;height:30px;line-height:40px;text-align:right;">
                                         <span style="color:#cbcbcb;">{:L("折合")}(USDT)</span>
                                     </div>
                                     <div style="width:100%;height:30px;line-height:20px;text-align:right;">
                                         <span class="fch" id="zhehe_{$vo.name}">0.000000</span>
+                                    </div>
+                                </div>
+                                <div style="width:25%;height:60px;float:left;">
+                                    <div style="width:100%;height:30px;line-height:40px;text-align:right;">
+                                        <span style="color:#cbcbcb;">{:L("占比")}</span>
+                                    </div>
+                                    <div style="width:100%;height:30px;line-height:20px;text-align:right;">
+                                        <span class="fch" id="pct_{$vo.name}" style="font-weight:600;color:#03A66D;">--</span>
                                     </div>
                                 </div>
                             </div>
@@ -326,7 +415,7 @@
             <!--                </div>-->
             <!--            </div>-->
             <!--            <div style="width:100%;height:60px;">-->
-            <!--                <div style="width:33.33%;height:60px;float:left;">-->
+            <!--                <div style="width:25%;height:60px;float:left;">-->
             <!--                    <div style="width:100%;height:30px;line-height:40px;">-->
             <!--                        <span style="color:#cbcbcb;">{:L("可用")}</span>-->
             <!--                    </div>-->
@@ -334,7 +423,7 @@
             <!--                        <span class="fch" id="num_{$vo.name}">0.000000</span>-->
             <!--                    </div>-->
             <!--                </div>-->
-            <!--                <div style="width:33.33%;height:60px;float:left;">-->
+            <!--                <div style="width:25%;height:60px;float:left;">-->
             <!--                    <div style="width:100%;height:30px;line-height:40px;">-->
             <!--                        <span style="color:#cbcbcb;">{:L("冻结")}</span>-->
             <!--                    </div>-->
@@ -342,7 +431,7 @@
             <!--                        <span class="fch" id="numd_{$vo.name}">0.000000</span>-->
             <!--                    </div>-->
             <!--                </div>-->
-            <!--                <div style="width:33.33%;height:60px;float:left;">-->
+            <!--                <div style="width:25%;height:60px;float:left;">-->
             <!--                    <div style="width:100%;height:30px;line-height:40px;text-align:right;">-->
             <!--                        <span style="color:#cbcbcb;">{:L("折合")}(USDT)</span>-->
             <!--                    </div>-->
@@ -447,9 +536,43 @@
 
 </body>
 
-<script src="https://cdn.staticfile.org/jquery/2.1.1/jquery.min.js"></script>
+<script src="/Public/Static/vendor/jquery/jquery.min.js"></script>
 <script type="text/javascript" src="/Public/Static/js/layer/layer.js" ></script>
 <script type="text/javascript">
+
+    function assetParse(v) {
+        if (v === null || v === undefined) return NaN;
+        var s = String(v).replace(/<[^>]*>/g, '').replace(/,/g, '').trim();
+        if (s === '' || s === '--') return NaN;
+        var n = parseFloat(s);
+        return isFinite(n) ? n : NaN;
+    }
+    function assetCoin(v) {
+        var n = assetParse(v);
+        if (!isFinite(n)) return '--';
+        return n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 8});
+    }
+    function assetUsdt(v) {
+        var n = assetParse(v);
+        if (!isFinite(n)) return '--';
+        return n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    }
+    function updateAssetPercents() {
+        var total = assetParse($('#allzhehebox').text());
+        if (!isFinite(total)) total = 0;
+        $('[id^="zhehe_"]').each(function () {
+            var name = this.id.substring(6);
+            var span = document.getElementById('pct_' + name);
+            if (!span) return;
+            var v = assetParse($(this).text());
+            if (total > 0 && isFinite(v)) {
+                $(span).text((v / total * 100).toFixed(2) + '%');
+            } else {
+                $(span).text('--');
+            }
+        });
+    }
+
     function getmoney_usdt(){
         var coin = "usdt";
         var numid = "#num_" + coin;
@@ -459,9 +582,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -477,9 +601,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -495,9 +620,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -513,9 +639,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -531,9 +658,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -549,9 +677,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -567,9 +696,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -585,9 +715,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -603,9 +734,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -621,9 +753,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -639,9 +772,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -657,9 +791,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -675,9 +810,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -693,9 +829,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -711,9 +848,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -729,9 +867,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -747,9 +886,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -765,9 +905,10 @@
         {'coin':coin},
         function(data){
             if(data.code == 1){
-                $(numid).html(data.num);
-                $(numdid).html(data.numd);
-                $(zheheid).html(data.zhe);
+                $(numid).html(assetCoin(data.num));
+                $(numdid).html(assetCoin(data.numd));
+                $(zheheid).html(assetUsdt(data.zhe));
+                updateAssetPercents();
             }else{
                 console.log("error");
             }
@@ -799,6 +940,7 @@
         setInterval("getallzhehe()",2000);
         getallzhehe();
         getmoney_usdt();
+        updateAssetPercents();
     });
 </script>
 <script type="text/javascript">
@@ -806,7 +948,8 @@
         $.post("{:U('User/getallzhehe')}",
         function(data){
             if(data.code == 1){
-                $("#allzhehebox").html(data.allzhehe);
+                $("#allzhehebox").html(assetUsdt(data.allzhehe));
+                updateAssetPercents();
             }
         });
     }
@@ -838,7 +981,7 @@
                                 '</div>'+
                                 '</div>'+
                                 '<div style="width:100%;height:60px;">'+
-                                '<div style="width:33.33%;height:60px;float:left;">'+
+                                '<div style="width:25%;height:60px;float:left;">'+
                                 '<div style="width:100%;height:30px;line-height:40px;">'+
                                 '<span style="color:#cbcbcb;">{:l("可用")}</span>'+
                                 '</div>'+
@@ -846,7 +989,7 @@
                                 '<span class="fch">' + val.num + '</span>'+
                                 '</div>'+
                                 '</div>'+
-                                '<div style="width:33.33%;height:60px;float:left;">'+
+                                '<div style="width:25%;height:60px;float:left;">'+
                                 '<div style="width:100%;height:30px;line-height:40px;">'+
                                 '<span style="color:#cbcbcb;">{:l("冻结")}</span>'+
                                 '</div>'+
@@ -854,7 +997,7 @@
                                 '<span class="fch">' + val.numd + '</span>'+
                                 '</div>'+
                                 '</div>'+
-                                '<div style="width:33.33%;height:60px;float:left;">'+
+                                '<div style="width:25%;height:60px;float:left;">'+
                                 '<div style="width:100%;height:30px;line-height:40px;text-align:right;">'+
                                 '<span style="color:#cbcbcb;">{:l("折合")}(USDT)</span>'+
                                 '</div>'+

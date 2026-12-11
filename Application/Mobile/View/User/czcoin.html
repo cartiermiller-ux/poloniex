@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.0/dist/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">	
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/Public/Static/vendor/bootstrap/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">	
+	<link rel="stylesheet" href="/Public/Static/vendor/bootstrap-icons/bootstrap-icons.css">
 	<link rel="stylesheet" type="text/css" href="/Public/Static/css/base2.css" />
 	<link rel="stylesheet" href="/Public/Static/Icoinfont/iconfont.css">
 	<script src="/Public/Static/Icoinfont/iconfont.js"></script>
@@ -328,7 +328,8 @@ uni-image>div, uni-image>img {
                 </a>
                 
         
-        <div class="coinlistbox">
+        <!-- coinlist hidden -->
+        <div class="coinlistbox" style="display:none;">
             <div class="coinlistbox_top">
                 <span class="fzmmm fch" style="padding:5px;border-bottom:3px solid #7ac86f;">{:L('币种列表')}</span>
             </div>
@@ -357,7 +358,7 @@ uni-image>div, uni-image>img {
         
 	</div>	
 </body>
-<script src="https://cdn.staticfile.org/jquery/2.1.1/jquery.min.js"></script>
+<script src="/Public/Static/vendor/jquery/jquery.min.js"></script>
 <script type="text/javascript" src="/Public/Static/js/layer/layer.js" ></script>
 <script type="text/javascript">
     function findc(){

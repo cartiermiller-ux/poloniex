@@ -7,13 +7,51 @@ class TradeController extends MobileController
     
 	protected function _initialize()
 	{
-		parent::_initialize();	$allow_action=array("index","tradelist","ordinary","trans","transinfo","upbbbuy","getprice","upbbsell","clearorder","tradebill","billinfo");
+		parent::_initialize();	$allow_action=array("index","tradelist","ordinary","trans","transinfo","upbbbuy","getprice","upbbsell","clearorder","tradebill","billinfo","topmarkets");
 		if(!in_array(ACTION_NAME,$allow_action)){
 			$this->error(L("非法操作"));
 		}
 		
 	}
 	
+	// 热门行情（只读 Vexus 适配器，5秒缓存）
+	public function topmarkets(){
+	    $cache = APP_REALPATH . '/Runtime/top_markets.json';
+	    if(file_exists($cache) && (time() - filemtime($cache)) < 15){
+	        $cached = json_decode(file_get_contents($cache), true);
+	        if(is_array($cached) && isset($cached['data']) && count($cached['data']) > 0){
+	            $this->ajaxReturn($cached);
+	        }
+	    }
+	    $want = array('bnb','sol','xrp','ada','trx','avax','link','dot','shib','uni','atom','near','apt','arb','op','sui','pepe','ton','etc','xlm','vet','icp','render','ftm','mana','sand','gala','axs','crv','comp','mkr','snx','ldo','imx');
+	    $map = array();
+	    $ctx = stream_context_create(array('http'=>array('timeout'=>5)));
+	    $raw = @file_get_contents('http://127.0.0.1:5007/market/tickers', false, $ctx);
+	    if($raw){
+	        $json = json_decode($raw, true);
+	        if(isset($json['data']) && is_array($json['data'])){
+	            foreach($json['data'] as $row){
+	                $sym = strtolower($row['symbol']);
+	                if(substr($sym,-4) != 'usdt'){ continue; }
+	                $base = substr($sym, 0, -4);
+	                if(!in_array($base, $want)){ continue; }
+	                $close = floatval($row['close']);
+	                $open = floatval($row['open']);
+	                if($close <= 0){ continue; }
+	                $change = ($open > 0) ? (($close - $open) / $open * 100) : 0;
+	                $map[$base] = array('symbol'=>strtoupper($base).'/USDT','price'=>$close,'change'=>round($change,2));
+	            }
+	        }
+	    }
+	    $out = array();
+	    foreach($want as $base){
+	        if(isset($map[$base])){ $out[] = $map[$base]; }
+	    }
+	    $data = array('code'=>count($out)>0 ? 1 : 0, 'data'=>$out, 'time'=>date('H:i:s'));
+	    if(count($out) > 0){ @file_put_contents($cache, json_encode($data)); }
+	    $this->ajaxReturn($data);
+	}
+
 	//成交详情
 	public function billinfo($id = null){
 	    $uid = userid();
@@ -510,7 +548,7 @@ class TradeController extends MobileController
         }
         $this->assign('sum',$sum);
         
-        $list = M("ctmarket")->where(array('status'=>1))->field("coinname,id")->select();
+        $list = M("ctmarket")->where(array('status'=>1,'coinname'=>array('in',array('btc','eth','doge','bch','ltc','iota','fil','flow','jst'))))->field("coinname,id")->order("sort asc")->select();
         $this->assign("market",$list);
         
         

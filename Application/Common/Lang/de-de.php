@@ -292,6 +292,7 @@ return [
 	"添加" => "Erhöhung",
 	"没有保存地址" => "Keine gespeicherte Adresse",
 	"折合" => "Gleichwertige",
+	"占比" => "Anteil",
 	"去交易" => "Zum Handel",
 	"财务记录" => "Finanzielle Aufzeichnungen",
 	"合约建仓" => "Bau eines Vertragslagers",
